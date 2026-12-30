@@ -18,7 +18,7 @@ import sbt.*
 
 object AppDependencies {
 
-  val bootstrapVersion = "10.9.0"
+  val bootstrapVersion = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     play.sbt.PlayImport.ws,
